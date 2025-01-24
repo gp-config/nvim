@@ -38,7 +38,17 @@ end
 --       from the fonts table below, choose a  INFO: FONT_INDEX number,
 --       then change the DEFAULT_FONT_INDEX.
 
-local DEFAULT_FONT_INDEX = 3
+local DEFAULT_FONT_INDEX = 12
+
+-- local new_gui_fonts = {
+-- --{ "NAME", "LINE SPACING" }
+--   { "Monaspace Xenon:h9", "4" },
+--   { "Monaspace Xenon:h9", "0" },
+-- }
+
+-- function table_row_into_menu_item(table_row)
+-- TODO: turn a row object into an object compatible with telescope-menu (see: gui_font_options.items)
+-- end
 
 local gui_font_options = {
   items = {
@@ -94,14 +104,79 @@ local gui_font_options = {
     },
     -- INFO: FONT_INDEX: 7
     {
-      "[md][ls-5] Berkeley Mono:h11",
+      "[md][ls-3] Berkeley Mono:h11",
       function()
         vim.opt.guifont = "Berkeley Mono:h11"
-        vim.opt.linespace = 5
+        vim.opt.linespace = 3
       end,
     },
-    -- SECTION: [lg]
     -- INFO: FONT_INDEX: 8
+    {
+      "[md][ls-1] Fantasque Sans Mono 11",
+      function()
+        vim.opt.guifont = "Fantasque Sans Mono:h11"
+        vim.opt.linespace = 1
+      end,
+    },
+    -- INFO: FONT_INDEX: 9
+    {
+      "[md][ls-2] Fantasque Sans Mono:h12",
+      function()
+        vim.opt.guifont = "Fantasque Sans Mono:h12"
+        vim.opt.linespace = 2
+      end,
+    },
+    -- INFO: FONT_INDEX: 10
+    {
+      "[md][ls-3] Fantasque Sans Mono:h13",
+      function()
+        vim.opt.guifont = "Fantasque Sans Mono:h13"
+        vim.opt.linespace = 3
+      end,
+    },
+    -- INFO: FONT_INDEX: 11
+    {
+      "[md][ls-3] Fantasque Sans Mono:h14",
+      function()
+        vim.opt.guifont = "Fantasque Sans Mono:h14"
+        vim.opt.linespace = 3
+      end,
+    },
+    -- INFO: FONT_INDEX: 12
+    {
+      "[md][ls-3] Anka/Coder 11",
+      function()
+        vim.opt.guifont = "Anka/Coder:h11"
+        vim.opt.linespace = 3
+      end,
+    },
+    -- INFO: FONT_INDEX: 13
+    {
+      "[md][ls-3] Anka/Coder:h12",
+      function()
+        vim.opt.guifont = "Anka/Coder:h12"
+        vim.opt.linespace = 3
+      end,
+    },
+    -- INFO: FONT_INDEX: 14
+    {
+      "[md][ls-3] Anka/Coder:h13",
+      function()
+        vim.opt.guifont = "Anka/Coder:h13"
+        vim.opt.linespace = 3
+      end,
+    },
+    -- INFO: FONT_INDEX: 15
+    {
+      "[md][ls-3] Anka/Coder:h14",
+      function()
+        vim.opt.guifont = "Anka/Coder:h14"
+        vim.opt.linespace = 3
+      end,
+    },
+    --
+    -- SECTION: [lg]
+    -- INFO: FONT_INDEX: 16
     {
       "[lg][ls-8] Monaspace Xenon SemiBold:h11",
       function()
@@ -109,7 +184,7 @@ local gui_font_options = {
         vim.opt.linespace = 8
       end,
     },
-    -- INFO: FONT_INDEX: 9
+    -- INFO: FONT_INDEX: 17
     {
       "[lg][ls-5] Berkeley Mono:h12",
       function()
@@ -117,7 +192,7 @@ local gui_font_options = {
         vim.opt.linespace = 5
       end,
     },
-    -- INFO: FONT_INDEX: 10
+    -- INFO: FONT_INDEX: 18
     {
       "[lg][ls-0] Berkeley Mono:h12",
       function()
@@ -126,7 +201,7 @@ local gui_font_options = {
       end,
     },
     -- SECTION: [xl]
-    -- INFO: FONT_INDEX: 11
+    -- INFO: FONT_INDEX: 19
     {
       "[xl][ls-8] Monaspace Xenon SemiBold:h13",
       function()
