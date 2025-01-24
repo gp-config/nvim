@@ -122,14 +122,14 @@ function M.config()
   -- lots of good, high-focus light and dark options.
   --
   -- local colorscheme = "zenbones"             -- supports light/dark --
-  -- local colorscheme = "tokyobones"           -- supports light/dark -- light/dark both nice for elixir
-  -- local colorscheme = "kanagawabones"        -- supports dark       -- nice
+  local colorscheme = "tokyobones"           -- supports light/dark -- light/dark both nice for elixir
+  -- local colorscheme = "kanagawabones"        -- supports dark       -- nice, also good for elixir
   -- local colorscheme = "forestbones"          -- supports light/dark -- dark is nice
   -- local colorscheme = "rosebones"            -- supports light/dark -- rosey colors, dark variant has blue bg
   -- local colorscheme = "vimbones"             -- supports light      -- bright green, it's ok
   -- local colorscheme = "neobones"             -- supports light/dark -- nice -- light is minty, dark is a deep sea blue
   -- local colorscheme = "seoulbones"           -- supports light/dark -- mid -- low contrast, bright colors
-  -- local colorscheme = "duckbones"            -- supports dark       -- kind anice for HTML
+  -- local colorscheme = "duckbones"            -- supports dark       -- kinda nice for HTML, elixir 
   -- local colorscheme = "nordbones"            -- supports dark       -- mid
   -- local colorscheme = "randombones"          -- picks a random zenbones theme --
   --
@@ -204,7 +204,7 @@ function M.config()
   -- default (built in theme)
   -- new default light or dark theme for neovim (version >= 0.10.0), VERY nice!
   --
-  local colorscheme = "default"                  -- light/dark
+  -- local colorscheme = "default"                  -- light/dark
 
 
 
@@ -215,7 +215,7 @@ function M.config()
 
   -- INFO: auto-set colorscheme for certain file types
 
-  vim.g.gp_autocolor_enabled = true
+  vim.g.gp_autocolor_enabled = false
 
   define_language_colors({
     filetype = "*.rs",
