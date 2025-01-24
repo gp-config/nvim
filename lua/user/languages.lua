@@ -1,4 +1,5 @@
 --stylua: ignore start
+-- NOTE: see all the supported language servers here: https://github.com/williamboman/mason-lspconfig.nvim?tab=readme-ov-file#available-lsp-servers
 local languages = {
 
   { treesitter = "lua",        lsp = "lua_ls"        },
@@ -13,7 +14,8 @@ local languages = {
   { treesitter = "json"                              },
   { treesitter = "yaml",       lsp = "yamlls"        },
   { treesitter = "markdown",   lsp = "marksman"      },
-  { treesitter = "elixir"                            }, -- INFO: lexical is the elixir LS in use. it's installed manually on my system, and set up separately in `user.lspconfig`.
+  { treesitter = "elixir",     lsp = "elixirls"      },
+  -- { treesitter = "elixir"                            }, -- INFO: lexical is the elixir LS in use. it's installed manually on my system, and set up separately in `user.lspconfig`.
   { treesitter = "eex"                               },
   { treesitter = "heex"                              },
   { treesitter = "rust",       lsp = "rust_analyzer" },
